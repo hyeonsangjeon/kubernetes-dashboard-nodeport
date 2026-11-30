@@ -1,3 +1,5 @@
+> **Archived — End of Life / Security Notice:** This 2019 example grants `cluster-admin` in `kube-system` and exposes Kubernetes Dashboard via NodePort on legacy Kubernetes manifests. Do not use in production. Archived read-only for historical reference.
+
 # Kubernetes Dashboard deploy using Nodeport
 
 This example shows how to set up the dashboard[1] using a custom NodePort In the kubernetes[k8s] environment. 
